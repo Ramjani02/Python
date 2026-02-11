@@ -1,0 +1,10 @@
+#Error and Exception-------------------------------------------->>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>.
+1->syntax erroe
+print("HEllo"
+
+Zero Division Error
+x=10/0
+
+2->try and except
+      try-->risky code:try block run
+      except-->problem handle it

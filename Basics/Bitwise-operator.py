@@ -1,0 +1,15 @@
+a=7
+b=9
+print(a&b)
+print(a|b)
+print(a^b)
+print(~b)
+print(~a)
+print(a>>1)
+print(a<<1)
+print(b>>1)
+print(b<<1)
+print(a>>b)
+print(a<<b)
+print(b>>a)
+print(b<<a)
